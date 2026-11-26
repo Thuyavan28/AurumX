@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" role="img" aria-label="AurumX Animated Bullion Header">
+  <defs>
+    <clipPath id="coinClip">
+      <circle cx="185" cy="180" r="88"/>
+    </clipPath>
+    <clipPath id="bannerClip">
+      <rect x="0" y="0" width="1200" height="360" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Solid obsidian backdrop -->
+    <rect width="1200" height="360" fill="#080A0E"/>
+
+    <!-- Subtle architectural grid lines -->
+    <g stroke="#F5C518" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="72" x2="1200" y2="72"/>
+      <line x1="0" y1="144" x2="1200" y2="144"/>
+      <line x1="0" y1="216" x2="1200" y2="216"/>
+      <line x1="0" y1="288" x2="1200" y2="288"/>
+      <line x1="340" y1="0" x2="340" y2="360"/>
+      <line x1="640" y1="0" x2="640" y2="360"/>
+      <line x1="940" y1="0" x2="940" y2="360"/>
+    </g>
+
+    <!-- Outer gold border -->
+    <rect x="2" y="2" width="1196" height="356" rx="20" fill="none" stroke="#F5C518" stroke-opacity="0.35" stroke-width="2"/>
+
+    <!-- Animated orbital precision rings around coin -->
+    <circle cx="185" cy="180" r="126" fill="none" stroke="#F5C518" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 185 180" to="360 185 180" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="185" cy="180" r="110" fill="none" stroke="#FFE15D" stroke-opacity="0.24" stroke-width="1.2" stroke-dasharray="18 10">
+      <animateTransform attributeName="transform" type="rotate" from="360 185 180" to="0 185 180" dur="22s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Pulsing halo -->
+    <circle cx="185" cy="180" r="98" fill="#F5C518" fill-opacity="0.06">
+      <animate attributeName="r" values="94;104;94" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values="0.04;0.11;0.04" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Minted gold bullion coin face -->
+    <circle cx="185" cy="180" r="92" fill="#12100A" stroke="#F5C518" stroke-width="6"/>
+    <circle cx="185" cy="180" r="78" fill="none" stroke="#FFE15D" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <!-- Rotating reeded coin ticks -->
+    <g stroke="#F5C518" stroke-width="2" stroke-linecap="round" stroke-opacity="0.7">
+      <circle cx="185" cy="180" r="98" fill="none" stroke-dasharray="2 6.5">
+        <animateTransform attributeName="transform" type="rotate" from="0 185 180" to="360 185 180" dur="45s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Sculpted X monogram inside coin -->
+    <g transform="translate(185 180)">
+      <path d="M-40,-40 L40,40" stroke="#F5C518" stroke-width="16" stroke-linecap="round"/>
+      <path d="M40,-40 L-40,40" stroke="#080A0E" stroke-width="24" stroke-linecap="round"/>
+      <path d="M40,-40 L-40,40" stroke="#FFE15D" stroke-width="16" stroke-linecap="round"/>
+    </g>
+
+    <!-- Specular glint sweeping across coin -->
+    <g clip-path="url(#coinClip)">
+      <polygon points="40,80 78,80 30,280 -8,280" fill="#FFE15D" fill-opacity="0.22">
+        <animateTransform attributeName="transform" type="translate" values="-60 0; 340 0; 340 0" keyTimes="0;0.45;1" dur="4.2s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+
+    <!-- Silver satellite dot -->
+    <circle cx="249" cy="116" r="5" fill="#EFF4FA">
+      <animate attributeName="r" values="4.5;6;4.5" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Main title and branding -->
+    <text x="342" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="10" fill="#F5C518">AURUMX</text>
+    <text x="345" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#A0AAB8">GLOBAL GOLD &amp; SILVER INTELLIGENCE</text>
+
+    <!-- Gold accent divider -->
+    <rect x="344" y="168" width="90" height="3.5" rx="2" fill="#F5C518">
+      <animate attributeName="width" values="70;160;70" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Feature summary line -->
+    <text x="344" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF">
+      Live Spot · 128 Countries · 1g &amp; 8g Carat Dual Rates · Smart Buy Guide · Forecast · 2000–2026 History
+    </text>
+
+    <!-- Status / KPI pills -->
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">
+      <rect x="344" y="238" width="142" height="34" rx="17" fill="#1A170D" stroke="#F5C518" stroke-opacity="0.55"/>
+      <circle cx="364" cy="255" r="4" fill="#16C784">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="376" y="260" fill="#FFE15D">LIVE XAU &amp; XAG</text>
+
+      <rect x="498" y="238" width="142" height="34" rx="17" fill="#11151C" stroke="#282E39"/>
+      <text x="520" y="260" fill="#FFFFFF">1 CARAT = 8G</text>
+
+      <rect x="652" y="238" width="150" height="34" rx="17" fill="#11151C" stroke="#282E39"/>
+      <text x="674" y="260" fill="#FFFFFF">128 COUNTRIES</text>
+
+      <rect x="814" y="238" width="176" height="34" rx="17" fill="#11151C" stroke="#282E39"/>
+      <text x="834" y="260" fill="#FFFFFF">ANDROID + WEB</text>
+    </g>
+
+    <!-- Animated gold pulse sparkline on right -->
+    <polyline
+      fill="none"
+      stroke="#F5C518"
+      stroke-width="2.5"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      points="950,130 980,124 1005,134 1035,112 1065,118 1095,94 1125,102 1158,76"
+      stroke-dasharray="320"
+      stroke-dashoffset="320">
+      <animate attributeName="stroke-dashoffset" values="320;0;0" keyTimes="0;0.55;1" dur="3.5s" repeatCount="indefinite"/>
+    </polyline>
+    <circle cx="1158" cy="76" r="4.5" fill="#FFE15D">
+      <animate attributeName="r" values="3.5;7;3.5" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Bottom animated progress track -->
+    <rect x="344" y="302" width="814" height="3" rx="1.5" fill="#282E39"/>
+    <rect x="344" y="302" width="160" height="3" rx="1.5" fill="#F5C518">
+      <animate attributeName="x" values="344;998;344" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
